@@ -1,0 +1,48 @@
+# Node modules (large dependency folder)
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables (contains secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS-specific junk files
+.DS_Store
+Thumbs.db
+
+# Build output
+dist/
+build/
+out/
+
+# Cache files
+.cache/
+.tmp/
+.npm/
+.yarn/cache
+.pnpm-store/
+
+# Coverage reports
+coverage/
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# TypeScript build files
+*.tsbuildinfo
+
+# Optional: lock files if not required
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
